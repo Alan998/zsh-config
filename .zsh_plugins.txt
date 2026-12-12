@@ -1,0 +1,17 @@
+# antidote plugin list — order matters!
+
+# 1. Extra completion definitions (only added to fpath, nothing sourced)
+zsh-users/zsh-completions kind:fpath path:src
+
+# 2. Run compinit (local plugin) — must be after fpath is complete
+#    and before fzf-tab
+$ZDOTDIR/plugins/compinit
+
+# 3. fzf-powered tab completion — after compinit, before widget wrappers
+Aloxaf/fzf-tab
+
+# 4. Fish-like inline suggestions from history/completions
+zsh-users/zsh-autosuggestions
+
+# 5. Syntax highlighting — keep last
+zdharma-continuum/fast-syntax-highlighting
